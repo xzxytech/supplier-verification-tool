@@ -23,3 +23,5 @@ Small importers, Amazon/Shopify sellers and first-time buyers comparing Chinese 
 
 ## How to start
 Send the supplier link or name + product + quantity + destination country. First supplier trial $35, report in 48 hours. If the report shows the supplier cannot meet your MOQ or price, that answer is the product — you just saved a deposit.
+
+Prefer to run the numbers yourself? Landed-profit calculator (spreadsheet): https://xzxebay.gumroad.com/l/aimznn
